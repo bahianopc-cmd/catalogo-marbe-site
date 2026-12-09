@@ -1,0 +1,9 @@
+{
+  "description": "Catálogo MARBE, site da Marbe Solutions com produtos e serviços em aço inox, com área administrativa com senha para adicionar e apagar produtos.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Catálogo MARBE Admin",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "catalogo-marbe-admin"
+}

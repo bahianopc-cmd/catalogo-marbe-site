@@ -1,0 +1,28 @@
+# Dependências e caches
+node_modules/
+.bun-cache/
+
+# Segredos e dados locais — NUNCA vão para o GitHub
+.env
+data/
+app.db
+app.db-shm
+app.db-wal
+
+# Arquivos internos do painel Muse (não fazem parte do site publicado)
+# ATENÇÃO: DATA-PLAN.md fica fora do GitHub de propósito — ele registra o
+# histórico do projeto, que não deve ir para o repositório público.
+DATA-PLAN.md
+.harness/
+.space-build/
+.space-build-cvm/
+audits/
+icon.webp
+.xmds-icon
+AGENTS.md
+
+# Saídas de build intermediárias (o site compilado em client/dist SIM vai,
+# é ele que a hospedagem serve)
+client/dist-cvm/
+server/dist/
+*.tsbuildinfo
